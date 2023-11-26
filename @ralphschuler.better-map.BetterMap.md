@@ -245,7 +245,7 @@ ___
 
 #### Defined in
 
-[packages/better-map/src/index.ts:7](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/better-map/src/index.ts#L7)
+[packages/better-map/src/index.ts:7](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/better-map/src/index.ts#L7)
 
 ___
 
@@ -367,7 +367,7 @@ ___
 
 #### Defined in
 
-[packages/better-map/src/index.ts:16](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/better-map/src/index.ts#L16)
+[packages/better-map/src/index.ts:16](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/better-map/src/index.ts#L16)
 
 ___
 
@@ -416,7 +416,7 @@ ___
 
 #### Defined in
 
-[packages/better-map/src/index.ts:2](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/better-map/src/index.ts#L2)
+[packages/better-map/src/index.ts:2](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/better-map/src/index.ts#L2)
 
 ___
 

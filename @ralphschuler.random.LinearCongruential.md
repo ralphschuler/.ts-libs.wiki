@@ -45,7 +45,7 @@
 
 #### Defined in
 
-[strategies/LinearCongruential.strategy.ts:6](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/random/src/strategies/LinearCongruential.strategy.ts#L6)
+[strategies/LinearCongruential.strategy.ts:6](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/LinearCongruential.strategy.ts#L6)
 
 ## Properties
 
@@ -59,7 +59,7 @@
 
 #### Defined in
 
-[PseudoRandomNumberGenerator.ts:4](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/random/src/PseudoRandomNumberGenerator.ts#L4)
+[PseudoRandomNumberGenerator.ts:4](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/PseudoRandomNumberGenerator.ts#L4)
 
 ## Methods
 
@@ -77,7 +77,7 @@
 
 #### Defined in
 
-[strategies/LinearCongruential.strategy.ts:10](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/random/src/strategies/LinearCongruential.strategy.ts#L10)
+[strategies/LinearCongruential.strategy.ts:10](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/LinearCongruential.strategy.ts#L10)
 
 ___
 
@@ -102,4 +102,4 @@ ___
 
 #### Defined in
 
-[strategies/LinearCongruential.strategy.ts:36](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/random/src/strategies/LinearCongruential.strategy.ts#L36)
+[strategies/LinearCongruential.strategy.ts:36](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/LinearCongruential.strategy.ts#L36)

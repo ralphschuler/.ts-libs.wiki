@@ -48,7 +48,7 @@
 
 #### Defined in
 
-[index.ts:52](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/neuronal-network/src/index.ts#L52)
+[index.ts:52](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/neuronal-network/src/index.ts#L52)
 
 ## Properties
 
@@ -58,7 +58,7 @@
 
 #### Defined in
 
-[index.ts:50](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/neuronal-network/src/index.ts#L50)
+[index.ts:50](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/neuronal-network/src/index.ts#L50)
 
 ## Methods
 
@@ -78,7 +78,7 @@
 
 #### Defined in
 
-[index.ts:58](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/neuronal-network/src/index.ts#L58)
+[index.ts:58](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/neuronal-network/src/index.ts#L58)
 
 ___
 
@@ -92,4 +92,4 @@ ___
 
 #### Defined in
 
-[index.ts:66](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/neuronal-network/src/index.ts#L66)
+[index.ts:66](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/neuronal-network/src/index.ts#L66)
