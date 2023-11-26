@@ -48,7 +48,7 @@
 
 #### Defined in
 
-[PseudoRandomItemSelector.ts:18](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/PseudoRandomItemSelector.ts#L18)
+[PseudoRandomItemSelector.ts:18](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/PseudoRandomItemSelector.ts#L18)
 
 • **new PseudoRandomItemSelector**\<`T`\>(`items`, `seed`): [`PseudoRandomItemSelector`](../wiki/@ralphschuler.random.PseudoRandomItemSelector)\<`T`\>
 
@@ -71,7 +71,7 @@
 
 #### Defined in
 
-[PseudoRandomItemSelector.ts:19](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/PseudoRandomItemSelector.ts#L19)
+[PseudoRandomItemSelector.ts:19](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/PseudoRandomItemSelector.ts#L19)
 
 • **new PseudoRandomItemSelector**\<`T`\>(`items`, `rng`): [`PseudoRandomItemSelector`](../wiki/@ralphschuler.random.PseudoRandomItemSelector)\<`T`\>
 
@@ -94,7 +94,7 @@
 
 #### Defined in
 
-[PseudoRandomItemSelector.ts:20](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/PseudoRandomItemSelector.ts#L20)
+[PseudoRandomItemSelector.ts:20](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/PseudoRandomItemSelector.ts#L20)
 
 • **new PseudoRandomItemSelector**\<`T`\>(`items`, `rng?`, `seed?`): [`PseudoRandomItemSelector`](../wiki/@ralphschuler.random.PseudoRandomItemSelector)\<`T`\>
 
@@ -118,7 +118,7 @@
 
 #### Defined in
 
-[PseudoRandomItemSelector.ts:24](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/PseudoRandomItemSelector.ts#L24)
+[PseudoRandomItemSelector.ts:24](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/PseudoRandomItemSelector.ts#L24)
 
 ## Properties
 
@@ -128,7 +128,7 @@
 
 #### Defined in
 
-[PseudoRandomItemSelector.ts:14](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/PseudoRandomItemSelector.ts#L14)
+[PseudoRandomItemSelector.ts:14](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/PseudoRandomItemSelector.ts#L14)
 
 ___
 
@@ -138,7 +138,7 @@ ___
 
 #### Defined in
 
-[PseudoRandomItemSelector.ts:16](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/PseudoRandomItemSelector.ts#L16)
+[PseudoRandomItemSelector.ts:16](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/PseudoRandomItemSelector.ts#L16)
 
 ___
 
@@ -148,7 +148,7 @@ ___
 
 #### Defined in
 
-[PseudoRandomItemSelector.ts:15](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/PseudoRandomItemSelector.ts#L15)
+[PseudoRandomItemSelector.ts:15](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/PseudoRandomItemSelector.ts#L15)
 
 ## Methods
 
@@ -162,4 +162,4 @@ ___
 
 #### Defined in
 
-[PseudoRandomItemSelector.ts:66](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/PseudoRandomItemSelector.ts#L66)
+[PseudoRandomItemSelector.ts:66](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/PseudoRandomItemSelector.ts#L66)

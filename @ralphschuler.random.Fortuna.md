@@ -55,7 +55,7 @@
 
 #### Defined in
 
-[strategies/Fortuna.strategy.ts:14](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/Fortuna.strategy.ts#L14)
+[strategies/Fortuna.strategy.ts:14](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/strategies/Fortuna.strategy.ts#L14)
 
 ## Properties
 
@@ -65,7 +65,7 @@
 
 #### Defined in
 
-[strategies/Fortuna.strategy.ts:12](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/Fortuna.strategy.ts#L12)
+[strategies/Fortuna.strategy.ts:12](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/strategies/Fortuna.strategy.ts#L12)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[strategies/Fortuna.strategy.ts:11](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/Fortuna.strategy.ts#L11)
+[strategies/Fortuna.strategy.ts:11](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/strategies/Fortuna.strategy.ts#L11)
 
 ___
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-[strategies/Fortuna.strategy.ts:10](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/Fortuna.strategy.ts#L10)
+[strategies/Fortuna.strategy.ts:10](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/strategies/Fortuna.strategy.ts#L10)
 
 ___
 
@@ -95,7 +95,7 @@ ___
 
 #### Defined in
 
-[strategies/Fortuna.strategy.ts:8](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/Fortuna.strategy.ts#L8)
+[strategies/Fortuna.strategy.ts:8](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/strategies/Fortuna.strategy.ts#L8)
 
 ___
 
@@ -105,7 +105,7 @@ ___
 
 #### Defined in
 
-[strategies/Fortuna.strategy.ts:7](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/Fortuna.strategy.ts#L7)
+[strategies/Fortuna.strategy.ts:7](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/strategies/Fortuna.strategy.ts#L7)
 
 ___
 
@@ -115,7 +115,7 @@ ___
 
 #### Defined in
 
-[strategies/Fortuna.strategy.ts:9](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/Fortuna.strategy.ts#L9)
+[strategies/Fortuna.strategy.ts:9](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/strategies/Fortuna.strategy.ts#L9)
 
 ___
 
@@ -129,7 +129,7 @@ ___
 
 #### Defined in
 
-[PseudoRandomNumberGenerator.ts:4](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/PseudoRandomNumberGenerator.ts#L4)
+[PseudoRandomNumberGenerator.ts:4](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/PseudoRandomNumberGenerator.ts#L4)
 
 ## Methods
 
@@ -150,7 +150,7 @@ ___
 
 #### Defined in
 
-[strategies/Fortuna.strategy.ts:23](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/Fortuna.strategy.ts#L23)
+[strategies/Fortuna.strategy.ts:23](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/strategies/Fortuna.strategy.ts#L23)
 
 ___
 
@@ -170,7 +170,7 @@ ___
 
 #### Defined in
 
-[strategies/Fortuna.strategy.ts:42](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/Fortuna.strategy.ts#L42)
+[strategies/Fortuna.strategy.ts:42](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/strategies/Fortuna.strategy.ts#L42)
 
 ___
 
@@ -188,7 +188,7 @@ ___
 
 #### Defined in
 
-[strategies/Fortuna.strategy.ts:97](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/Fortuna.strategy.ts#L97)
+[strategies/Fortuna.strategy.ts:97](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/strategies/Fortuna.strategy.ts#L97)
 
 ___
 
@@ -213,7 +213,7 @@ ___
 
 #### Defined in
 
-[strategies/Fortuna.strategy.ts:115](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/Fortuna.strategy.ts#L115)
+[strategies/Fortuna.strategy.ts:115](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/strategies/Fortuna.strategy.ts#L115)
 
 ___
 
@@ -227,7 +227,7 @@ ___
 
 #### Defined in
 
-[strategies/Fortuna.strategy.ts:76](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/Fortuna.strategy.ts#L76)
+[strategies/Fortuna.strategy.ts:76](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/strategies/Fortuna.strategy.ts#L76)
 
 ___
 
@@ -241,4 +241,4 @@ ___
 
 #### Defined in
 
-[strategies/Fortuna.strategy.ts:59](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/Fortuna.strategy.ts#L59)
+[strategies/Fortuna.strategy.ts:59](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/strategies/Fortuna.strategy.ts#L59)

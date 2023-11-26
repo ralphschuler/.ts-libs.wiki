@@ -54,7 +54,7 @@
 
 #### Defined in
 
-[strategies/LaggedFibonacci.strategy.ts:12](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/LaggedFibonacci.strategy.ts#L12)
+[strategies/LaggedFibonacci.strategy.ts:12](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/strategies/LaggedFibonacci.strategy.ts#L12)
 
 ## Properties
 
@@ -64,7 +64,7 @@
 
 #### Defined in
 
-[strategies/LaggedFibonacci.strategy.ts:10](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/LaggedFibonacci.strategy.ts#L10)
+[strategies/LaggedFibonacci.strategy.ts:10](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/strategies/LaggedFibonacci.strategy.ts#L10)
 
 ___
 
@@ -74,7 +74,7 @@ ___
 
 #### Defined in
 
-[strategies/LaggedFibonacci.strategy.ts:7](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/LaggedFibonacci.strategy.ts#L7)
+[strategies/LaggedFibonacci.strategy.ts:7](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/strategies/LaggedFibonacci.strategy.ts#L7)
 
 ___
 
@@ -84,7 +84,7 @@ ___
 
 #### Defined in
 
-[strategies/LaggedFibonacci.strategy.ts:8](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/LaggedFibonacci.strategy.ts#L8)
+[strategies/LaggedFibonacci.strategy.ts:8](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/strategies/LaggedFibonacci.strategy.ts#L8)
 
 ___
 
@@ -94,7 +94,7 @@ ___
 
 #### Defined in
 
-[strategies/LaggedFibonacci.strategy.ts:9](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/LaggedFibonacci.strategy.ts#L9)
+[strategies/LaggedFibonacci.strategy.ts:9](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/strategies/LaggedFibonacci.strategy.ts#L9)
 
 ___
 
@@ -108,7 +108,7 @@ ___
 
 #### Defined in
 
-[PseudoRandomNumberGenerator.ts:4](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/PseudoRandomNumberGenerator.ts#L4)
+[PseudoRandomNumberGenerator.ts:4](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/PseudoRandomNumberGenerator.ts#L4)
 
 ___
 
@@ -118,7 +118,7 @@ ___
 
 #### Defined in
 
-[strategies/LaggedFibonacci.strategy.ts:6](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/LaggedFibonacci.strategy.ts#L6)
+[strategies/LaggedFibonacci.strategy.ts:6](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/strategies/LaggedFibonacci.strategy.ts#L6)
 
 ## Methods
 
@@ -132,7 +132,7 @@ ___
 
 #### Defined in
 
-[strategies/LaggedFibonacci.strategy.ts:26](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/LaggedFibonacci.strategy.ts#L26)
+[strategies/LaggedFibonacci.strategy.ts:26](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/strategies/LaggedFibonacci.strategy.ts#L26)
 
 ___
 
@@ -150,7 +150,7 @@ ___
 
 #### Defined in
 
-[strategies/LaggedFibonacci.strategy.ts:45](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/strategies/LaggedFibonacci.strategy.ts#L45)
+[strategies/LaggedFibonacci.strategy.ts:45](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/strategies/LaggedFibonacci.strategy.ts#L45)
 
 ___
 
@@ -175,4 +175,4 @@ ___
 
 #### Defined in
 
-[PseudoRandomNumberGenerator.ts:24](https://github.com/ralphschuler/ts-libs/blob/28fa76a/packages/random/src/PseudoRandomNumberGenerator.ts#L24)
+[PseudoRandomNumberGenerator.ts:24](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/PseudoRandomNumberGenerator.ts#L24)
