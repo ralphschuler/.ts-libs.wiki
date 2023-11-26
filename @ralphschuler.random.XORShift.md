@@ -46,7 +46,7 @@
 
 #### Defined in
 
-[strategies/XORShift.strategy.ts:8](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/random/src/strategies/XORShift.strategy.ts#L8)
+[strategies/XORShift.strategy.ts:8](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/random/src/strategies/XORShift.strategy.ts#L8)
 
 ## Properties
 
@@ -60,7 +60,7 @@
 
 #### Defined in
 
-[PseudoRandomNumberGenerator.ts:4](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/random/src/PseudoRandomNumberGenerator.ts#L4)
+[PseudoRandomNumberGenerator.ts:4](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/random/src/PseudoRandomNumberGenerator.ts#L4)
 
 ___
 
@@ -70,7 +70,7 @@ ___
 
 #### Defined in
 
-[strategies/XORShift.strategy.ts:6](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/random/src/strategies/XORShift.strategy.ts#L6)
+[strategies/XORShift.strategy.ts:6](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/random/src/strategies/XORShift.strategy.ts#L6)
 
 ## Methods
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[strategies/XORShift.strategy.ts:23](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/random/src/strategies/XORShift.strategy.ts#L23)
+[strategies/XORShift.strategy.ts:23](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/random/src/strategies/XORShift.strategy.ts#L23)
 
 ___
 
@@ -113,4 +113,4 @@ ___
 
 #### Defined in
 
-[strategies/XORShift.strategy.ts:47](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/random/src/strategies/XORShift.strategy.ts#L47)
+[strategies/XORShift.strategy.ts:47](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/random/src/strategies/XORShift.strategy.ts#L47)

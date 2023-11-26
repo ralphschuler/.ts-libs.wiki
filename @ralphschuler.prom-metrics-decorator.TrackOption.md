@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[index.ts:15](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/prom-metrics-decorator/src/index.ts#L15)
+[index.ts:15](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/prom-metrics-decorator/src/index.ts#L15)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[index.ts:16](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/prom-metrics-decorator/src/index.ts#L16)
+[index.ts:16](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/prom-metrics-decorator/src/index.ts#L16)

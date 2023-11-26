@@ -55,7 +55,7 @@
 
 #### Defined in
 
-[index.ts:78](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/neuronal-network/src/index.ts#L78)
+[index.ts:78](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/neuronal-network/src/index.ts#L78)
 
 ## Properties
 
@@ -65,7 +65,7 @@
 
 #### Defined in
 
-[index.ts:75](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/neuronal-network/src/index.ts#L75)
+[index.ts:75](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/neuronal-network/src/index.ts#L75)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[index.ts:74](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/neuronal-network/src/index.ts#L74)
+[index.ts:74](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/neuronal-network/src/index.ts#L74)
 
 ___
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-[index.ts:76](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/neuronal-network/src/index.ts#L76)
+[index.ts:76](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/neuronal-network/src/index.ts#L76)
 
 ## Methods
 
@@ -105,7 +105,7 @@ ___
 
 #### Defined in
 
-[index.ts:99](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/neuronal-network/src/index.ts#L99)
+[index.ts:99](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/neuronal-network/src/index.ts#L99)
 
 ___
 
@@ -119,7 +119,7 @@ ___
 
 #### Defined in
 
-[index.ts:91](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/neuronal-network/src/index.ts#L91)
+[index.ts:91](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/neuronal-network/src/index.ts#L91)
 
 ___
 
@@ -139,7 +139,7 @@ ___
 
 #### Defined in
 
-[index.ts:108](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/neuronal-network/src/index.ts#L108)
+[index.ts:108](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/neuronal-network/src/index.ts#L108)
 
 ___
 
@@ -153,7 +153,7 @@ ___
 
 #### Defined in
 
-[index.ts:125](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/neuronal-network/src/index.ts#L125)
+[index.ts:125](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/neuronal-network/src/index.ts#L125)
 
 ___
 
@@ -174,4 +174,4 @@ ___
 
 #### Defined in
 
-[index.ts:117](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/neuronal-network/src/index.ts#L117)
+[index.ts:117](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/neuronal-network/src/index.ts#L117)

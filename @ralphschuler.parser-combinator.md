@@ -108,7 +108,7 @@
 
 #### Defined in
 
-[parser.ts:75](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/parser.ts#L75)
+[parser.ts:75](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/parser.ts#L75)
 
 ___
 
@@ -118,7 +118,7 @@ ___
 
 #### Defined in
 
-[inputTypes.ts:12](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/inputTypes.ts#L12)
+[inputTypes.ts:12](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/inputTypes.ts#L12)
 
 ___
 
@@ -144,7 +144,7 @@ ___
 
 #### Defined in
 
-[parser.ts:82](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/parser.ts#L82)
+[parser.ts:82](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/parser.ts#L82)
 
 ___
 
@@ -162,7 +162,7 @@ ___
 
 #### Defined in
 
-[parser.ts:60](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/parser.ts#L60)
+[parser.ts:60](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/parser.ts#L60)
 
 ___
 
@@ -180,7 +180,7 @@ ___
 
 #### Defined in
 
-[parser.ts:73](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/parser.ts#L73)
+[parser.ts:73](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/parser.ts#L73)
 
 ## Variables
 
@@ -190,7 +190,7 @@ ___
 
 #### Defined in
 
-[index.ts:314](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L314)
+[index.ts:314](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L314)
 
 ___
 
@@ -200,7 +200,7 @@ ___
 
 #### Defined in
 
-[unicode.ts:17](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/unicode.ts#L17)
+[unicode.ts:17](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/unicode.ts#L17)
 
 ___
 
@@ -210,7 +210,7 @@ ___
 
 #### Defined in
 
-[index.ts:414](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L414)
+[index.ts:414](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L414)
 
 ___
 
@@ -220,7 +220,7 @@ ___
 
 #### Defined in
 
-[index.ts:439](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L439)
+[index.ts:439](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L439)
 
 ___
 
@@ -230,7 +230,7 @@ ___
 
 #### Defined in
 
-[unicode.ts:16](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/unicode.ts#L16)
+[unicode.ts:16](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/unicode.ts#L16)
 
 ___
 
@@ -240,7 +240,7 @@ ___
 
 #### Defined in
 
-[index.ts:802](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L802)
+[index.ts:802](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L802)
 
 ___
 
@@ -250,7 +250,7 @@ ___
 
 #### Defined in
 
-[index.ts:16](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L16)
+[index.ts:16](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L16)
 
 ___
 
@@ -260,7 +260,7 @@ ___
 
 #### Defined in
 
-[index.ts:444](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L444)
+[index.ts:444](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L444)
 
 ___
 
@@ -270,7 +270,7 @@ ___
 
 #### Defined in
 
-[index.ts:469](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L469)
+[index.ts:469](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L469)
 
 ___
 
@@ -280,7 +280,7 @@ ___
 
 #### Defined in
 
-[index.ts:828](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L828)
+[index.ts:828](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L828)
 
 ___
 
@@ -290,7 +290,7 @@ ___
 
 #### Defined in
 
-[index.ts:332](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L332)
+[index.ts:332](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L332)
 
 ___
 
@@ -300,7 +300,7 @@ ___
 
 #### Defined in
 
-[index.ts:788](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L788)
+[index.ts:788](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L788)
 
 ___
 
@@ -310,7 +310,7 @@ ___
 
 #### Defined in
 
-[index.ts:820](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L820)
+[index.ts:820](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L820)
 
 ## Functions
 
@@ -330,7 +330,7 @@ ___
 
 #### Defined in
 
-[index.ts:728](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L728)
+[index.ts:728](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L728)
 
 ___
 
@@ -350,7 +350,7 @@ ___
 
 #### Defined in
 
-[index.ts:474](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L474)
+[index.ts:474](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L474)
 
 ___
 
@@ -370,7 +370,7 @@ ___
 
 #### Defined in
 
-[index.ts:710](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L710)
+[index.ts:710](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L710)
 
 ___
 
@@ -422,7 +422,7 @@ ___
 
 #### Defined in
 
-[index.ts:662](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L662)
+[index.ts:662](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L662)
 
 ___
 
@@ -442,7 +442,7 @@ ___
 
 #### Defined in
 
-[index.ts:283](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L283)
+[index.ts:283](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L283)
 
 ___
 
@@ -468,7 +468,7 @@ ___
 
 #### Defined in
 
-[index.ts:623](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L623)
+[index.ts:623](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L623)
 
 ▸ **choice**\<`A`, `B`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A` \| `B`\>
 
@@ -491,7 +491,7 @@ ___
 
 #### Defined in
 
-[index.ts:624](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L624)
+[index.ts:624](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L624)
 
 ▸ **choice**\<`A`, `B`, `C`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A` \| `B` \| `C`\>
 
@@ -515,7 +515,7 @@ ___
 
 #### Defined in
 
-[index.ts:625](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L625)
+[index.ts:625](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L625)
 
 ▸ **choice**\<`A`, `B`, `C`, `D`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A` \| `B` \| `C` \| `D`\>
 
@@ -540,7 +540,7 @@ ___
 
 #### Defined in
 
-[index.ts:626](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L626)
+[index.ts:626](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L626)
 
 ▸ **choice**\<`A`, `B`, `C`, `D`, `E`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A` \| `B` \| `C` \| `D` \| `E`\>
 
@@ -566,7 +566,7 @@ ___
 
 #### Defined in
 
-[index.ts:627](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L627)
+[index.ts:627](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L627)
 
 ▸ **choice**\<`A`, `B`, `C`, `D`, `E`, `F`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A` \| `B` \| `C` \| `D` \| `E` \| `F`\>
 
@@ -593,7 +593,7 @@ ___
 
 #### Defined in
 
-[index.ts:628](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L628)
+[index.ts:628](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L628)
 
 ▸ **choice**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A` \| `B` \| `C` \| `D` \| `E` \| `F` \| `G`\>
 
@@ -621,7 +621,7 @@ ___
 
 #### Defined in
 
-[index.ts:629](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L629)
+[index.ts:629](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L629)
 
 ▸ **choice**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A` \| `B` \| `C` \| `D` \| `E` \| `F` \| `G` \| `H`\>
 
@@ -650,7 +650,7 @@ ___
 
 #### Defined in
 
-[index.ts:630](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L630)
+[index.ts:630](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L630)
 
 ▸ **choice**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A` \| `B` \| `C` \| `D` \| `E` \| `F` \| `G` \| `H` \| `I`\>
 
@@ -680,7 +680,7 @@ ___
 
 #### Defined in
 
-[index.ts:631](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L631)
+[index.ts:631](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L631)
 
 ▸ **choice**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A` \| `B` \| `C` \| `D` \| `E` \| `F` \| `G` \| `H` \| `I` \| `J`\>
 
@@ -711,7 +711,7 @@ ___
 
 #### Defined in
 
-[index.ts:632](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L632)
+[index.ts:632](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L632)
 
 ▸ **choice**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A` \| `B` \| `C` \| `D` \| `E` \| `F` \| `G` \| `H` \| `I` \| `J` \| `K`\>
 
@@ -743,7 +743,7 @@ ___
 
 #### Defined in
 
-[index.ts:633](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L633)
+[index.ts:633](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L633)
 
 ▸ **choice**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`, `L`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A` \| `B` \| `C` \| `D` \| `E` \| `F` \| `G` \| `H` \| `I` \| `J` \| `K` \| `L`\>
 
@@ -776,7 +776,7 @@ ___
 
 #### Defined in
 
-[index.ts:634](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L634)
+[index.ts:634](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L634)
 
 ▸ **choice**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`, `L`, `M`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A` \| `B` \| `C` \| `D` \| `E` \| `F` \| `G` \| `H` \| `I` \| `J` \| `K` \| `L` \| `M`\>
 
@@ -810,7 +810,7 @@ ___
 
 #### Defined in
 
-[index.ts:635](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L635)
+[index.ts:635](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L635)
 
 ▸ **choice**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`, `L`, `M`, `N`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A` \| `B` \| `C` \| `D` \| `E` \| `F` \| `G` \| `H` \| `I` \| `J` \| `K` \| `L` \| `M` \| `N`\>
 
@@ -845,7 +845,7 @@ ___
 
 #### Defined in
 
-[index.ts:636](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L636)
+[index.ts:636](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L636)
 
 ▸ **choice**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`, `L`, `M`, `N`, `O`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A` \| `B` \| `C` \| `D` \| `E` \| `F` \| `G` \| `H` \| `I` \| `J` \| `K` \| `L` \| `M` \| `N` \| `O`\>
 
@@ -881,7 +881,7 @@ ___
 
 #### Defined in
 
-[index.ts:637](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L637)
+[index.ts:637](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L637)
 
 ▸ **choice**(`parsers`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`any`\>
 
@@ -897,7 +897,7 @@ ___
 
 #### Defined in
 
-[index.ts:638](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L638)
+[index.ts:638](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L638)
 
 ___
 
@@ -924,7 +924,7 @@ ___
 
 #### Defined in
 
-[index.ts:72](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L72)
+[index.ts:72](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L72)
 
 ▸ **composeParsers**\<`A`, `B`, `C`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A`\>
 
@@ -948,7 +948,7 @@ ___
 
 #### Defined in
 
-[index.ts:73](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L73)
+[index.ts:73](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L73)
 
 ▸ **composeParsers**\<`A`, `B`, `C`, `D`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A`\>
 
@@ -973,7 +973,7 @@ ___
 
 #### Defined in
 
-[index.ts:74](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L74)
+[index.ts:74](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L74)
 
 ▸ **composeParsers**\<`A`, `B`, `C`, `D`, `E`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A`\>
 
@@ -999,7 +999,7 @@ ___
 
 #### Defined in
 
-[index.ts:75](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L75)
+[index.ts:75](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L75)
 
 ▸ **composeParsers**\<`A`, `B`, `C`, `D`, `E`, `F`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A`\>
 
@@ -1026,7 +1026,7 @@ ___
 
 #### Defined in
 
-[index.ts:76](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L76)
+[index.ts:76](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L76)
 
 ▸ **composeParsers**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A`\>
 
@@ -1054,7 +1054,7 @@ ___
 
 #### Defined in
 
-[index.ts:77](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L77)
+[index.ts:77](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L77)
 
 ▸ **composeParsers**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A`\>
 
@@ -1083,7 +1083,7 @@ ___
 
 #### Defined in
 
-[index.ts:78](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L78)
+[index.ts:78](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L78)
 
 ▸ **composeParsers**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A`\>
 
@@ -1113,7 +1113,7 @@ ___
 
 #### Defined in
 
-[index.ts:79](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L79)
+[index.ts:79](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L79)
 
 ▸ **composeParsers**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A`\>
 
@@ -1144,7 +1144,7 @@ ___
 
 #### Defined in
 
-[index.ts:80](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L80)
+[index.ts:80](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L80)
 
 ▸ **composeParsers**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A`\>
 
@@ -1176,7 +1176,7 @@ ___
 
 #### Defined in
 
-[index.ts:81](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L81)
+[index.ts:81](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L81)
 
 ▸ **composeParsers**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`, `L`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A`\>
 
@@ -1209,7 +1209,7 @@ ___
 
 #### Defined in
 
-[index.ts:82](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L82)
+[index.ts:82](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L82)
 
 ▸ **composeParsers**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`, `L`, `M`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A`\>
 
@@ -1243,7 +1243,7 @@ ___
 
 #### Defined in
 
-[index.ts:83](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L83)
+[index.ts:83](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L83)
 
 ▸ **composeParsers**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`, `L`, `M`, `N`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A`\>
 
@@ -1278,7 +1278,7 @@ ___
 
 #### Defined in
 
-[index.ts:84](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L84)
+[index.ts:84](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L84)
 
 ▸ **composeParsers**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`, `L`, `M`, `N`, `O`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`A`\>
 
@@ -1314,7 +1314,7 @@ ___
 
 #### Defined in
 
-[index.ts:85](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L85)
+[index.ts:85](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L85)
 
 ▸ **composeParsers**(`parsers`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`any`\>
 
@@ -1330,7 +1330,7 @@ ___
 
 #### Defined in
 
-[index.ts:86](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L86)
+[index.ts:86](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L86)
 
 ___
 
@@ -1356,7 +1356,7 @@ ___
 
 #### Defined in
 
-[index.ts:147](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L147)
+[index.ts:147](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L147)
 
 ___
 
@@ -1385,7 +1385,7 @@ ___
 
 #### Defined in
 
-[index.ts:109](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L109)
+[index.ts:109](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L109)
 
 ___
 
@@ -1411,7 +1411,7 @@ ___
 
 #### Defined in
 
-[index.ts:129](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L129)
+[index.ts:129](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L129)
 
 ___
 
@@ -1439,7 +1439,7 @@ ___
 
 #### Defined in
 
-[index.ts:275](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L275)
+[index.ts:275](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L275)
 
 ___
 
@@ -1459,7 +1459,7 @@ ___
 
 #### Defined in
 
-[index.ts:706](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L706)
+[index.ts:706](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L706)
 
 ___
 
@@ -1479,7 +1479,7 @@ ___
 
 #### Defined in
 
-[index.ts:671](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L671)
+[index.ts:671](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L671)
 
 ___
 
@@ -1518,7 +1518,7 @@ ___
 
 #### Defined in
 
-[index.ts:182](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L182)
+[index.ts:182](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L182)
 
 ▸ **exactly**\<`T`, `N`\>(`n`): (`p`: [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`T`\>) => [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`T`, `T`]\>
 
@@ -1553,7 +1553,7 @@ ___
 
 #### Defined in
 
-[index.ts:183](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L183)
+[index.ts:183](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L183)
 
 ▸ **exactly**\<`T`, `N`\>(`n`): (`p`: [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`T`\>) => [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`T`, `T`, `T`]\>
 
@@ -1588,7 +1588,7 @@ ___
 
 #### Defined in
 
-[index.ts:184](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L184)
+[index.ts:184](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L184)
 
 ▸ **exactly**\<`T`, `N`\>(`n`): (`p`: [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`T`\>) => [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`T`, `T`, `T`, `T`]\>
 
@@ -1623,7 +1623,7 @@ ___
 
 #### Defined in
 
-[index.ts:185](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L185)
+[index.ts:185](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L185)
 
 ▸ **exactly**\<`T`, `N`\>(`n`): (`p`: [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`T`\>) => [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`T`, `T`, `T`, `T`, `T`]\>
 
@@ -1658,7 +1658,7 @@ ___
 
 #### Defined in
 
-[index.ts:186](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L186)
+[index.ts:186](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L186)
 
 ▸ **exactly**\<`T`, `N`\>(`n`): (`p`: [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`T`\>) => [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`T`, `T`, `T`, `T`, `T`, `T`]\>
 
@@ -1693,7 +1693,7 @@ ___
 
 #### Defined in
 
-[index.ts:187](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L187)
+[index.ts:187](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L187)
 
 ▸ **exactly**\<`T`, `N`\>(`n`): (`p`: [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`T`\>) => [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`T`, `T`, `T`, `T`, `T`, `T`, `T`]\>
 
@@ -1728,7 +1728,7 @@ ___
 
 #### Defined in
 
-[index.ts:188](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L188)
+[index.ts:188](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L188)
 
 ▸ **exactly**\<`T`, `N`\>(`n`): (`p`: [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`T`\>) => [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`]\>
 
@@ -1763,7 +1763,7 @@ ___
 
 #### Defined in
 
-[index.ts:189](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L189)
+[index.ts:189](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L189)
 
 ▸ **exactly**\<`T`, `N`\>(`n`): (`p`: [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`T`\>) => [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`]\>
 
@@ -1798,7 +1798,7 @@ ___
 
 #### Defined in
 
-[index.ts:190](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L190)
+[index.ts:190](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L190)
 
 ▸ **exactly**\<`T`, `N`\>(`n`): (`p`: [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`T`\>) => [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`]\>
 
@@ -1833,7 +1833,7 @@ ___
 
 #### Defined in
 
-[index.ts:191](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L191)
+[index.ts:191](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L191)
 
 ▸ **exactly**\<`T`, `N`\>(`n`): (`p`: [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`T`\>) => [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`]\>
 
@@ -1868,7 +1868,7 @@ ___
 
 #### Defined in
 
-[index.ts:192](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L192)
+[index.ts:192](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L192)
 
 ▸ **exactly**\<`T`, `N`\>(`n`): (`p`: [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`T`\>) => [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`]\>
 
@@ -1903,7 +1903,7 @@ ___
 
 #### Defined in
 
-[index.ts:193](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L193)
+[index.ts:193](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L193)
 
 ▸ **exactly**\<`T`, `N`\>(`n`): (`p`: [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`T`\>) => [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`]\>
 
@@ -1938,7 +1938,7 @@ ___
 
 #### Defined in
 
-[index.ts:194](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L194)
+[index.ts:194](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L194)
 
 ▸ **exactly**\<`T`, `N`\>(`n`): (`p`: [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`T`\>) => [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`]\>
 
@@ -1973,7 +1973,7 @@ ___
 
 #### Defined in
 
-[index.ts:195](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L195)
+[index.ts:195](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L195)
 
 ▸ **exactly**\<`T`, `N`\>(`n`): (`p`: [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`T`\>) => [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`, `T`]\>
 
@@ -2008,7 +2008,7 @@ ___
 
 #### Defined in
 
-[index.ts:196](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L196)
+[index.ts:196](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L196)
 
 ▸ **exactly**\<`T`\>(`n`): (`p`: [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`T`\>) => [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`T`[]\>
 
@@ -2042,7 +2042,7 @@ ___
 
 #### Defined in
 
-[index.ts:197](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L197)
+[index.ts:197](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L197)
 
 ___
 
@@ -2069,7 +2069,7 @@ ___
 
 #### Defined in
 
-[index.ts:118](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L118)
+[index.ts:118](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L118)
 
 ___
 
@@ -2089,7 +2089,7 @@ ___
 
 #### Defined in
 
-[unicode.ts:43](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/unicode.ts#L43)
+[unicode.ts:43](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/unicode.ts#L43)
 
 ___
 
@@ -2110,7 +2110,7 @@ ___
 
 #### Defined in
 
-[unicode.ts:27](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/unicode.ts#L27)
+[unicode.ts:27](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/unicode.ts#L27)
 
 ___
 
@@ -2132,7 +2132,7 @@ ___
 
 #### Defined in
 
-[unicode.ts:19](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/unicode.ts#L19)
+[unicode.ts:19](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/unicode.ts#L19)
 
 ___
 
@@ -2154,7 +2154,7 @@ ___
 
 #### Defined in
 
-[unicode.ts:36](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/unicode.ts#L36)
+[unicode.ts:36](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/unicode.ts#L36)
 
 ___
 
@@ -2182,7 +2182,7 @@ ___
 
 #### Defined in
 
-[index.ts:756](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L756)
+[index.ts:756](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L756)
 
 ___
 
@@ -2208,7 +2208,7 @@ ___
 
 #### Defined in
 
-[index.ts:225](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L225)
+[index.ts:225](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L225)
 
 ___
 
@@ -2234,7 +2234,7 @@ ___
 
 #### Defined in
 
-[index.ts:252](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L252)
+[index.ts:252](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L252)
 
 ___
 
@@ -2262,7 +2262,7 @@ ___
 
 #### Defined in
 
-[index.ts:30](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L30)
+[index.ts:30](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L30)
 
 ___
 
@@ -2288,7 +2288,7 @@ ___
 
 #### Defined in
 
-[index.ts:267](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L267)
+[index.ts:267](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L267)
 
 ___
 
@@ -2308,7 +2308,7 @@ ___
 
 #### Defined in
 
-[index.ts:501](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L501)
+[index.ts:501](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L501)
 
 ___
 
@@ -2348,7 +2348,7 @@ ___
 
 #### Defined in
 
-[index.ts:102](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L102)
+[index.ts:102](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L102)
 
 ___
 
@@ -2374,7 +2374,7 @@ ___
 
 #### Defined in
 
-[index.ts:45](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L45)
+[index.ts:45](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L45)
 
 ▸ **pipeParsers**\<`A`, `B`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`B`\>
 
@@ -2397,7 +2397,7 @@ ___
 
 #### Defined in
 
-[index.ts:46](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L46)
+[index.ts:46](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L46)
 
 ▸ **pipeParsers**\<`A`, `B`, `C`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`C`\>
 
@@ -2421,7 +2421,7 @@ ___
 
 #### Defined in
 
-[index.ts:47](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L47)
+[index.ts:47](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L47)
 
 ▸ **pipeParsers**\<`A`, `B`, `C`, `D`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`D`\>
 
@@ -2446,7 +2446,7 @@ ___
 
 #### Defined in
 
-[index.ts:48](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L48)
+[index.ts:48](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L48)
 
 ▸ **pipeParsers**\<`A`, `B`, `C`, `D`, `E`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`E`\>
 
@@ -2472,7 +2472,7 @@ ___
 
 #### Defined in
 
-[index.ts:49](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L49)
+[index.ts:49](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L49)
 
 ▸ **pipeParsers**\<`A`, `B`, `C`, `D`, `E`, `F`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`F`\>
 
@@ -2499,7 +2499,7 @@ ___
 
 #### Defined in
 
-[index.ts:50](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L50)
+[index.ts:50](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L50)
 
 ▸ **pipeParsers**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`G`\>
 
@@ -2527,7 +2527,7 @@ ___
 
 #### Defined in
 
-[index.ts:51](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L51)
+[index.ts:51](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L51)
 
 ▸ **pipeParsers**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`H`\>
 
@@ -2556,7 +2556,7 @@ ___
 
 #### Defined in
 
-[index.ts:52](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L52)
+[index.ts:52](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L52)
 
 ▸ **pipeParsers**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`I`\>
 
@@ -2586,7 +2586,7 @@ ___
 
 #### Defined in
 
-[index.ts:53](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L53)
+[index.ts:53](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L53)
 
 ▸ **pipeParsers**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`J`\>
 
@@ -2617,7 +2617,7 @@ ___
 
 #### Defined in
 
-[index.ts:54](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L54)
+[index.ts:54](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L54)
 
 ▸ **pipeParsers**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`K`\>
 
@@ -2649,7 +2649,7 @@ ___
 
 #### Defined in
 
-[index.ts:55](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L55)
+[index.ts:55](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L55)
 
 ▸ **pipeParsers**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`, `L`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`L`\>
 
@@ -2682,7 +2682,7 @@ ___
 
 #### Defined in
 
-[index.ts:56](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L56)
+[index.ts:56](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L56)
 
 ▸ **pipeParsers**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`, `L`, `M`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`M`\>
 
@@ -2716,7 +2716,7 @@ ___
 
 #### Defined in
 
-[index.ts:57](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L57)
+[index.ts:57](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L57)
 
 ▸ **pipeParsers**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`, `L`, `M`, `N`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`N`\>
 
@@ -2751,7 +2751,7 @@ ___
 
 #### Defined in
 
-[index.ts:58](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L58)
+[index.ts:58](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L58)
 
 ▸ **pipeParsers**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`, `L`, `M`, `N`, `O`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`O`\>
 
@@ -2787,7 +2787,7 @@ ___
 
 #### Defined in
 
-[index.ts:59](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L59)
+[index.ts:59](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L59)
 
 ▸ **pipeParsers**(`parsers`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`any`\>
 
@@ -2803,7 +2803,7 @@ ___
 
 #### Defined in
 
-[index.ts:60](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L60)
+[index.ts:60](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L60)
 
 ___
 
@@ -2831,7 +2831,7 @@ ___
 
 #### Defined in
 
-[index.ts:767](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L767)
+[index.ts:767](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L767)
 
 ___
 
@@ -2859,7 +2859,7 @@ ___
 
 #### Defined in
 
-[index.ts:831](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L831)
+[index.ts:831](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L831)
 
 ___
 
@@ -2879,7 +2879,7 @@ ___
 
 #### Defined in
 
-[index.ts:377](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L377)
+[index.ts:377](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L377)
 
 ___
 
@@ -2920,7 +2920,7 @@ ___
 
 #### Defined in
 
-[index.ts:563](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L563)
+[index.ts:563](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L563)
 
 ___
 
@@ -2959,7 +2959,7 @@ ___
 
 #### Defined in
 
-[index.ts:604](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L604)
+[index.ts:604](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L604)
 
 ___
 
@@ -2985,7 +2985,7 @@ ___
 
 #### Defined in
 
-[index.ts:523](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L523)
+[index.ts:523](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L523)
 
 ▸ **sequenceOf**\<`A`, `B`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`A`, `B`]\>
 
@@ -3008,7 +3008,7 @@ ___
 
 #### Defined in
 
-[index.ts:524](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L524)
+[index.ts:524](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L524)
 
 ▸ **sequenceOf**\<`A`, `B`, `C`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`A`, `B`, `C`]\>
 
@@ -3032,7 +3032,7 @@ ___
 
 #### Defined in
 
-[index.ts:525](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L525)
+[index.ts:525](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L525)
 
 ▸ **sequenceOf**\<`A`, `B`, `C`, `D`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`A`, `B`, `C`, `D`]\>
 
@@ -3057,7 +3057,7 @@ ___
 
 #### Defined in
 
-[index.ts:526](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L526)
+[index.ts:526](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L526)
 
 ▸ **sequenceOf**\<`A`, `B`, `C`, `D`, `E`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`A`, `B`, `C`, `D`, `E`]\>
 
@@ -3083,7 +3083,7 @@ ___
 
 #### Defined in
 
-[index.ts:527](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L527)
+[index.ts:527](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L527)
 
 ▸ **sequenceOf**\<`A`, `B`, `C`, `D`, `E`, `F`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`A`, `B`, `C`, `D`, `E`, `F`]\>
 
@@ -3110,7 +3110,7 @@ ___
 
 #### Defined in
 
-[index.ts:528](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L528)
+[index.ts:528](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L528)
 
 ▸ **sequenceOf**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`A`, `B`, `C`, `D`, `E`, `F`, `G`]\>
 
@@ -3138,7 +3138,7 @@ ___
 
 #### Defined in
 
-[index.ts:529](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L529)
+[index.ts:529](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L529)
 
 ▸ **sequenceOf**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`]\>
 
@@ -3167,7 +3167,7 @@ ___
 
 #### Defined in
 
-[index.ts:530](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L530)
+[index.ts:530](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L530)
 
 ▸ **sequenceOf**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`]\>
 
@@ -3197,7 +3197,7 @@ ___
 
 #### Defined in
 
-[index.ts:531](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L531)
+[index.ts:531](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L531)
 
 ▸ **sequenceOf**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`]\>
 
@@ -3228,7 +3228,7 @@ ___
 
 #### Defined in
 
-[index.ts:532](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L532)
+[index.ts:532](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L532)
 
 ▸ **sequenceOf**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`]\>
 
@@ -3260,7 +3260,7 @@ ___
 
 #### Defined in
 
-[index.ts:533](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L533)
+[index.ts:533](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L533)
 
 ▸ **sequenceOf**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`, `L`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`, `L`]\>
 
@@ -3293,7 +3293,7 @@ ___
 
 #### Defined in
 
-[index.ts:534](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L534)
+[index.ts:534](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L534)
 
 ▸ **sequenceOf**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`, `L`, `M`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`, `L`, `M`]\>
 
@@ -3327,7 +3327,7 @@ ___
 
 #### Defined in
 
-[index.ts:535](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L535)
+[index.ts:535](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L535)
 
 ▸ **sequenceOf**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`, `L`, `M`, `N`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`, `L`, `M`, `N`]\>
 
@@ -3362,7 +3362,7 @@ ___
 
 #### Defined in
 
-[index.ts:536](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L536)
+[index.ts:536](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L536)
 
 ▸ **sequenceOf**\<`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`, `L`, `M`, `N`, `O`\>(`«destructured»`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<[`A`, `B`, `C`, `D`, `E`, `F`, `G`, `H`, `I`, `J`, `K`, `L`, `M`, `N`, `O`]\>
 
@@ -3398,7 +3398,7 @@ ___
 
 #### Defined in
 
-[index.ts:537](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L537)
+[index.ts:537](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L537)
 
 ▸ **sequenceOf**(`parsers`): [`Parser`](../wiki/@ralphschuler.parser-combinator.Parser)\<`any`[]\>
 
@@ -3414,7 +3414,7 @@ ___
 
 #### Defined in
 
-[index.ts:538](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L538)
+[index.ts:538](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L538)
 
 ___
 
@@ -3442,7 +3442,7 @@ ___
 
 #### Defined in
 
-[index.ts:22](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L22)
+[index.ts:22](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L22)
 
 ___
 
@@ -3469,7 +3469,7 @@ ___
 
 #### Defined in
 
-[index.ts:777](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L777)
+[index.ts:777](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L777)
 
 ___
 
@@ -3489,7 +3489,7 @@ ___
 
 #### Defined in
 
-[index.ts:346](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L346)
+[index.ts:346](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L346)
 
 ___
 
@@ -3517,7 +3517,7 @@ ___
 
 #### Defined in
 
-[parser.ts:256](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/parser.ts#L256)
+[parser.ts:256](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/parser.ts#L256)
 
 ___
 
@@ -3556,7 +3556,7 @@ ___
 
 #### Defined in
 
-[index.ts:845](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L845)
+[index.ts:845](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L845)
 
 ___
 
@@ -3595,7 +3595,7 @@ ___
 
 #### Defined in
 
-[index.ts:838](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L838)
+[index.ts:838](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L838)
 
 ___
 
@@ -3623,7 +3623,7 @@ ___
 
 #### Defined in
 
-[index.ts:94](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L94)
+[index.ts:94](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L94)
 
 ___
 
@@ -3651,7 +3651,7 @@ ___
 
 #### Defined in
 
-[index.ts:852](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L852)
+[index.ts:852](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L852)
 
 ___
 
@@ -3679,7 +3679,7 @@ ___
 
 #### Defined in
 
-[index.ts:863](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L863)
+[index.ts:863](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L863)
 
 ___
 
@@ -3709,7 +3709,7 @@ ___
 
 #### Defined in
 
-[parser.ts:47](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/parser.ts#L47)
+[parser.ts:47](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/parser.ts#L47)
 
 ___
 
@@ -3739,7 +3739,7 @@ ___
 
 #### Defined in
 
-[parser.ts:41](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/parser.ts#L41)
+[parser.ts:41](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/parser.ts#L41)
 
 ___
 
@@ -3770,7 +3770,7 @@ ___
 
 #### Defined in
 
-[parser.ts:50](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/parser.ts#L50)
+[parser.ts:50](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/parser.ts#L50)
 
 ___
 
@@ -3800,7 +3800,7 @@ ___
 
 #### Defined in
 
-[parser.ts:44](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/parser.ts#L44)
+[parser.ts:44](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/parser.ts#L44)
 
 ___
 
@@ -3840,4 +3840,4 @@ ___
 
 #### Defined in
 
-[index.ts:38](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/parser-combinator/src/index.ts#L38)
+[index.ts:38](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/parser-combinator/src/index.ts#L38)
