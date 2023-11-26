@@ -4,6 +4,25 @@
 
 A class for calling AI functions and managing interactions.
 
+**`Example`**
+
+```ts
+import { AIFunctionCaller } from "@withorbit/ai-function-caller";
+import { AIFunction } from "@withorbit/ai-function-caller";
+
+const functions: AIFunction<any>[] = [
+ {
+  name: "add",
+  method: async (args: any) => {
+  return args.a + args.b;
+ }
+];
+
+const aiFunctionCaller = new AIFunctionCaller(functions);
+const response = await aiFunctionCaller.query("What is 2 + 2?");
+console.log(response); // 4
+```
+
 ## Table of contents
 
 ### Constructors
@@ -45,7 +64,7 @@ Constructs an AIFunctionCaller instance.
 
 #### Defined in
 
-[index.ts:23](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/ai-function-caller/src/index.ts#L23)
+[index.ts:40](https://github.com/ralphschuler/ts-libs/blob/aaca676/packages/ai-function-caller/src/index.ts#L40)
 
 ## Properties
 
@@ -55,7 +74,7 @@ Constructs an AIFunctionCaller instance.
 
 #### Defined in
 
-[index.ts:15](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/ai-function-caller/src/index.ts#L15)
+[index.ts:32](https://github.com/ralphschuler/ts-libs/blob/aaca676/packages/ai-function-caller/src/index.ts#L32)
 
 ___
 
@@ -65,7 +84,7 @@ ___
 
 #### Defined in
 
-[index.ts:14](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/ai-function-caller/src/index.ts#L14)
+[index.ts:31](https://github.com/ralphschuler/ts-libs/blob/aaca676/packages/ai-function-caller/src/index.ts#L31)
 
 ___
 
@@ -75,7 +94,7 @@ ___
 
 #### Defined in
 
-[index.ts:16](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/ai-function-caller/src/index.ts#L16)
+[index.ts:33](https://github.com/ralphschuler/ts-libs/blob/aaca676/packages/ai-function-caller/src/index.ts#L33)
 
 ## Methods
 
@@ -93,7 +112,7 @@ A Promise resolving to MessageContent or AIFunctionCall.
 
 #### Defined in
 
-[index.ts:41](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/ai-function-caller/src/index.ts#L41)
+[index.ts:59](https://github.com/ralphschuler/ts-libs/blob/aaca676/packages/ai-function-caller/src/index.ts#L59)
 
 ___
 
@@ -113,9 +132,15 @@ Logs a message to the message array.
 
 `void`
 
+**`Example`**
+
+```ts
+
+```
+
 #### Defined in
 
-[index.ts:33](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/ai-function-caller/src/index.ts#L33)
+[index.ts:51](https://github.com/ralphschuler/ts-libs/blob/aaca676/packages/ai-function-caller/src/index.ts#L51)
 
 ___
 
@@ -139,7 +164,7 @@ A Promise resolving to MessageContent or AIFunctionCall.
 
 #### Defined in
 
-[index.ts:56](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/ai-function-caller/src/index.ts#L56)
+[index.ts:74](https://github.com/ralphschuler/ts-libs/blob/aaca676/packages/ai-function-caller/src/index.ts#L74)
 
 ___
 
@@ -165,7 +190,7 @@ A Promise resolving to MessageContent or AIFunctionCall.
 
 #### Defined in
 
-[index.ts:78](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/ai-function-caller/src/index.ts#L78)
+[index.ts:96](https://github.com/ralphschuler/ts-libs/blob/aaca676/packages/ai-function-caller/src/index.ts#L96)
 
 ___
 
@@ -187,6 +212,13 @@ Processes a user query and returns the response.
 
 A Promise resolving to the response.
 
+**`Example`**
+
+```ts
+const response = await aiFunctionCaller.query("What is 2 + 2?");
+console.log(response); // 4
+```
+
 #### Defined in
 
-[index.ts:98](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/ai-function-caller/src/index.ts#L98)
+[index.ts:121](https://github.com/ralphschuler/ts-libs/blob/aaca676/packages/ai-function-caller/src/index.ts#L121)
