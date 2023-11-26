@@ -35,7 +35,7 @@
 
 #### Defined in
 
-[packages/ts-error/src/types/NoThrowResult.type.ts:3](https://github.com/ralphschuler/ts-libs/blob/2bcc527/packages/ts-error/src/types/NoThrowResult.type.ts#L3)
+[packages/ts-error/src/types/NoThrowResult.type.ts:3](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/ts-error/src/types/NoThrowResult.type.ts#L3)
 
 ## Variables
 
@@ -55,7 +55,7 @@
 
 #### Defined in
 
-[packages/ts-error/src/index.ts:17](https://github.com/ralphschuler/ts-libs/blob/2bcc527/packages/ts-error/src/index.ts#L17)
+[packages/ts-error/src/index.ts:17](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/ts-error/src/index.ts#L17)
 
 ## Functions
 
@@ -75,7 +75,7 @@
 
 #### Defined in
 
-[packages/ts-error/src/utils/aggregateErrors.util.ts:3](https://github.com/ralphschuler/ts-libs/blob/2bcc527/packages/ts-error/src/utils/aggregateErrors.util.ts#L3)
+[packages/ts-error/src/utils/aggregateErrors.util.ts:3](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/ts-error/src/utils/aggregateErrors.util.ts#L3)
 
 ___
 
@@ -95,7 +95,7 @@ value is Error
 
 #### Defined in
 
-[packages/ts-error/src/utils/isError.util.ts:1](https://github.com/ralphschuler/ts-libs/blob/2bcc527/packages/ts-error/src/utils/isError.util.ts#L1)
+[packages/ts-error/src/utils/isError.util.ts:1](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/ts-error/src/utils/isError.util.ts#L1)
 
 ___
 
@@ -121,7 +121,7 @@ ___
 
 #### Defined in
 
-[packages/ts-error/src/utils/noThrow.util.ts:4](https://github.com/ralphschuler/ts-libs/blob/2bcc527/packages/ts-error/src/utils/noThrow.util.ts#L4)
+[packages/ts-error/src/utils/noThrow.util.ts:4](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/ts-error/src/utils/noThrow.util.ts#L4)
 
 ___
 
@@ -141,4 +141,4 @@ ___
 
 #### Defined in
 
-[packages/ts-error/src/utils/toNormalizedError.util.ts:4](https://github.com/ralphschuler/ts-libs/blob/2bcc527/packages/ts-error/src/utils/toNormalizedError.util.ts#L4)
+[packages/ts-error/src/utils/toNormalizedError.util.ts:4](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/ts-error/src/utils/toNormalizedError.util.ts#L4)

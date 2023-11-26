@@ -32,4 +32,4 @@
 
 #### Defined in
 
-[index.ts:5](https://github.com/ralphschuler/ts-libs/blob/2bcc527/packages/complex-compare/src/index.ts#L5)
+[index.ts:5](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/complex-compare/src/index.ts#L5)

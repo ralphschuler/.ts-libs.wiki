@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[index.ts:77](https://github.com/ralphschuler/ts-libs/blob/2bcc527/packages/binary-serializer/src/index.ts#L77)
+[index.ts:77](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/binary-serializer/src/index.ts#L77)
 
 ## Properties
 
@@ -52,7 +52,7 @@
 
 #### Defined in
 
-[index.ts:73](https://github.com/ralphschuler/ts-libs/blob/2bcc527/packages/binary-serializer/src/index.ts#L73)
+[index.ts:73](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/binary-serializer/src/index.ts#L73)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[index.ts:74](https://github.com/ralphschuler/ts-libs/blob/2bcc527/packages/binary-serializer/src/index.ts#L74)
+[index.ts:74](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/binary-serializer/src/index.ts#L74)
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-[index.ts:75](https://github.com/ralphschuler/ts-libs/blob/2bcc527/packages/binary-serializer/src/index.ts#L75)
+[index.ts:75](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/binary-serializer/src/index.ts#L75)
 
 ## Methods
 
@@ -96,7 +96,7 @@ ___
 
 #### Defined in
 
-[index.ts:84](https://github.com/ralphschuler/ts-libs/blob/2bcc527/packages/binary-serializer/src/index.ts#L84)
+[index.ts:84](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/binary-serializer/src/index.ts#L84)
 
 ___
 
@@ -116,7 +116,7 @@ ___
 
 #### Defined in
 
-[index.ts:161](https://github.com/ralphschuler/ts-libs/blob/2bcc527/packages/binary-serializer/src/index.ts#L161)
+[index.ts:161](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/binary-serializer/src/index.ts#L161)
 
 ___
 
@@ -136,7 +136,7 @@ ___
 
 #### Defined in
 
-[index.ts:134](https://github.com/ralphschuler/ts-libs/blob/2bcc527/packages/binary-serializer/src/index.ts#L134)
+[index.ts:134](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/binary-serializer/src/index.ts#L134)
 
 ___
 
@@ -150,7 +150,7 @@ ___
 
 #### Defined in
 
-[index.ts:169](https://github.com/ralphschuler/ts-libs/blob/2bcc527/packages/binary-serializer/src/index.ts#L169)
+[index.ts:169](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/binary-serializer/src/index.ts#L169)
 
 ___
 
@@ -171,7 +171,7 @@ ___
 
 #### Defined in
 
-[index.ts:127](https://github.com/ralphschuler/ts-libs/blob/2bcc527/packages/binary-serializer/src/index.ts#L127)
+[index.ts:127](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/binary-serializer/src/index.ts#L127)
 
 ___
 
@@ -192,7 +192,7 @@ ___
 
 #### Defined in
 
-[index.ts:106](https://github.com/ralphschuler/ts-libs/blob/2bcc527/packages/binary-serializer/src/index.ts#L106)
+[index.ts:106](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/binary-serializer/src/index.ts#L106)
 
 ___
 
@@ -212,4 +212,4 @@ ___
 
 #### Defined in
 
-[index.ts:173](https://github.com/ralphschuler/ts-libs/blob/2bcc527/packages/binary-serializer/src/index.ts#L173)
+[index.ts:173](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/binary-serializer/src/index.ts#L173)

@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[index.ts:3](https://github.com/ralphschuler/ts-libs/blob/2bcc527/packages/neuronal-network/src/index.ts#L3)
+[index.ts:3](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/neuronal-network/src/index.ts#L3)
 
 ___
 
@@ -33,4 +33,4 @@ ___
 
 #### Defined in
 
-[index.ts:2](https://github.com/ralphschuler/ts-libs/blob/2bcc527/packages/neuronal-network/src/index.ts#L2)
+[index.ts:2](https://github.com/ralphschuler/ts-libs/blob/b6d3a7c/packages/neuronal-network/src/index.ts#L2)
