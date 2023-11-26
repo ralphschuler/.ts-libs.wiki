@@ -58,7 +58,7 @@ Constructs a new Logger instance.
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:32](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L32)
+[packages/logger/src/Logger.ts:32](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L32)
 
 ## Properties
 
@@ -68,7 +68,7 @@ Constructs a new Logger instance.
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:9](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L9)
+[packages/logger/src/Logger.ts:9](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L9)
 
 ___
 
@@ -78,7 +78,7 @@ ___
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:10](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L10)
+[packages/logger/src/Logger.ts:10](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L10)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:11](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L11)
+[packages/logger/src/Logger.ts:11](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L11)
 
 ___
 
@@ -98,7 +98,7 @@ ___
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:8](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L8)
+[packages/logger/src/Logger.ts:8](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L8)
 
 ___
 
@@ -108,7 +108,7 @@ ___
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:12](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L12)
+[packages/logger/src/Logger.ts:12](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L12)
 
 ___
 
@@ -118,7 +118,7 @@ ___
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:14](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L14)
+[packages/logger/src/Logger.ts:14](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L14)
 
 ## Methods
 
@@ -140,7 +140,7 @@ Adds a breadcrumb to the logger's history.
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:271](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L271)
+[packages/logger/src/Logger.ts:271](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L271)
 
 ___
 
@@ -163,7 +163,7 @@ Logs a debug message with optional metadata.
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:215](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L215)
+[packages/logger/src/Logger.ts:215](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L215)
 
 ___
 
@@ -186,7 +186,7 @@ Logs an error message with optional metadata.
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:242](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L242)
+[packages/logger/src/Logger.ts:242](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L242)
 
 ___
 
@@ -209,7 +209,7 @@ Logs a fatal message with optional metadata.
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:251](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L251)
+[packages/logger/src/Logger.ts:251](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L251)
 
 ___
 
@@ -235,7 +235,7 @@ The formatted log message.
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:63](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L63)
+[packages/logger/src/Logger.ts:63](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L63)
 
 ___
 
@@ -253,7 +253,7 @@ The current timestamp.
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:52](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L52)
+[packages/logger/src/Logger.ts:52](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L52)
 
 ___
 
@@ -276,7 +276,7 @@ Logs an info message with optional metadata.
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:224](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L224)
+[packages/logger/src/Logger.ts:224](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L224)
 
 ___
 
@@ -300,7 +300,7 @@ Logs a message with the given log level and optional metadata.
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:113](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L113)
+[packages/logger/src/Logger.ts:113](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L113)
 
 ___
 
@@ -324,7 +324,7 @@ Logs a message at the specified log level with optional metadata.
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:263](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L263)
+[packages/logger/src/Logger.ts:263](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L263)
 
 ___
 
@@ -355,7 +355,7 @@ A wrapped version of the method that profiles its execution time.
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:165](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L165)
+[packages/logger/src/Logger.ts:165](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L165)
 
 ___
 
@@ -382,7 +382,7 @@ ___
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:183](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L183)
+[packages/logger/src/Logger.ts:183](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L183)
 
 ___
 
@@ -398,7 +398,7 @@ Displays the breadcrumbs stored in the logger's history.
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:278](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L278)
+[packages/logger/src/Logger.ts:278](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L278)
 
 ___
 
@@ -423,7 +423,7 @@ A wrapped version of the method that profiles its execution time.
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:206](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L206)
+[packages/logger/src/Logger.ts:206](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L206)
 
 ___
 
@@ -446,7 +446,7 @@ Logs a warning message with optional metadata.
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:233](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L233)
+[packages/logger/src/Logger.ts:233](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L233)
 
 ___
 
@@ -466,7 +466,7 @@ ___
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:124](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L124)
+[packages/logger/src/Logger.ts:124](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L124)
 
 ___
 
@@ -488,4 +488,4 @@ ___
 
 #### Defined in
 
-[packages/logger/src/Logger.ts:15](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/logger/src/Logger.ts#L15)
+[packages/logger/src/Logger.ts:15](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/logger/src/Logger.ts#L15)

@@ -55,7 +55,7 @@
 
 #### Defined in
 
-[strategies/MersenneTwister.strategy.ts:14](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/random/src/strategies/MersenneTwister.strategy.ts#L14)
+[strategies/MersenneTwister.strategy.ts:14](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/random/src/strategies/MersenneTwister.strategy.ts#L14)
 
 ## Properties
 
@@ -65,7 +65,7 @@
 
 #### Defined in
 
-[strategies/MersenneTwister.strategy.ts:10](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/random/src/strategies/MersenneTwister.strategy.ts#L10)
+[strategies/MersenneTwister.strategy.ts:10](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/random/src/strategies/MersenneTwister.strategy.ts#L10)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[strategies/MersenneTwister.strategy.ts:7](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/random/src/strategies/MersenneTwister.strategy.ts#L7)
+[strategies/MersenneTwister.strategy.ts:7](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/random/src/strategies/MersenneTwister.strategy.ts#L7)
 
 ___
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-[strategies/MersenneTwister.strategy.ts:8](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/random/src/strategies/MersenneTwister.strategy.ts#L8)
+[strategies/MersenneTwister.strategy.ts:8](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/random/src/strategies/MersenneTwister.strategy.ts#L8)
 
 ___
 
@@ -95,7 +95,7 @@ ___
 
 #### Defined in
 
-[strategies/MersenneTwister.strategy.ts:6](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/random/src/strategies/MersenneTwister.strategy.ts#L6)
+[strategies/MersenneTwister.strategy.ts:6](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/random/src/strategies/MersenneTwister.strategy.ts#L6)
 
 ___
 
@@ -105,7 +105,7 @@ ___
 
 #### Defined in
 
-[strategies/MersenneTwister.strategy.ts:9](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/random/src/strategies/MersenneTwister.strategy.ts#L9)
+[strategies/MersenneTwister.strategy.ts:9](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/random/src/strategies/MersenneTwister.strategy.ts#L9)
 
 ___
 
@@ -115,7 +115,7 @@ ___
 
 #### Defined in
 
-[strategies/MersenneTwister.strategy.ts:11](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/random/src/strategies/MersenneTwister.strategy.ts#L11)
+[strategies/MersenneTwister.strategy.ts:11](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/random/src/strategies/MersenneTwister.strategy.ts#L11)
 
 ___
 
@@ -125,7 +125,7 @@ ___
 
 #### Defined in
 
-[strategies/MersenneTwister.strategy.ts:12](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/random/src/strategies/MersenneTwister.strategy.ts#L12)
+[strategies/MersenneTwister.strategy.ts:12](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/random/src/strategies/MersenneTwister.strategy.ts#L12)
 
 ___
 
@@ -139,7 +139,7 @@ ___
 
 #### Defined in
 
-[PseudoRandomNumberGenerator.ts:4](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/random/src/PseudoRandomNumberGenerator.ts#L4)
+[PseudoRandomNumberGenerator.ts:4](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/random/src/PseudoRandomNumberGenerator.ts#L4)
 
 ## Methods
 
@@ -153,7 +153,7 @@ ___
 
 #### Defined in
 
-[strategies/MersenneTwister.strategy.ts:66](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/random/src/strategies/MersenneTwister.strategy.ts#L66)
+[strategies/MersenneTwister.strategy.ts:66](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/random/src/strategies/MersenneTwister.strategy.ts#L66)
 
 ___
 
@@ -173,7 +173,7 @@ ___
 
 #### Defined in
 
-[strategies/MersenneTwister.strategy.ts:24](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/random/src/strategies/MersenneTwister.strategy.ts#L24)
+[strategies/MersenneTwister.strategy.ts:24](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/random/src/strategies/MersenneTwister.strategy.ts#L24)
 
 ___
 
@@ -191,7 +191,7 @@ ___
 
 #### Defined in
 
-[strategies/MersenneTwister.strategy.ts:115](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/random/src/strategies/MersenneTwister.strategy.ts#L115)
+[strategies/MersenneTwister.strategy.ts:115](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/random/src/strategies/MersenneTwister.strategy.ts#L115)
 
 ___
 
@@ -216,7 +216,7 @@ ___
 
 #### Defined in
 
-[PseudoRandomNumberGenerator.ts:24](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/random/src/PseudoRandomNumberGenerator.ts#L24)
+[PseudoRandomNumberGenerator.ts:24](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/random/src/PseudoRandomNumberGenerator.ts#L24)
 
 ___
 
@@ -230,4 +230,4 @@ ___
 
 #### Defined in
 
-[strategies/MersenneTwister.strategy.ts:48](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/random/src/strategies/MersenneTwister.strategy.ts#L48)
+[strategies/MersenneTwister.strategy.ts:48](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/random/src/strategies/MersenneTwister.strategy.ts#L48)

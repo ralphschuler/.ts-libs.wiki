@@ -60,7 +60,7 @@
 
 #### Defined in
 
-[parser.ts:92](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/parser-combinator/src/parser.ts#L92)
+[parser.ts:92](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/parser-combinator/src/parser.ts#L92)
 
 ## Properties
 
@@ -70,7 +70,7 @@
 
 #### Defined in
 
-[parser.ts:90](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/parser-combinator/src/parser.ts#L90)
+[parser.ts:90](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/parser-combinator/src/parser.ts#L90)
 
 ## Methods
 
@@ -96,7 +96,7 @@
 
 #### Defined in
 
-[parser.ts:158](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/parser-combinator/src/parser.ts#L158)
+[parser.ts:158](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/parser-combinator/src/parser.ts#L158)
 
 ___
 
@@ -122,7 +122,7 @@ ___
 
 #### Defined in
 
-[parser.ts:146](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/parser-combinator/src/parser.ts#L146)
+[parser.ts:146](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/parser-combinator/src/parser.ts#L146)
 
 ___
 
@@ -149,7 +149,7 @@ ___
 
 #### Defined in
 
-[parser.ts:233](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/parser-combinator/src/parser.ts#L233)
+[parser.ts:233](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/parser-combinator/src/parser.ts#L233)
 
 ___
 
@@ -176,7 +176,7 @@ ___
 
 #### Defined in
 
-[parser.ts:195](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/parser-combinator/src/parser.ts#L195)
+[parser.ts:195](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/parser-combinator/src/parser.ts#L195)
 
 ___
 
@@ -202,7 +202,7 @@ ___
 
 #### Defined in
 
-[parser.ts:174](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/parser-combinator/src/parser.ts#L174)
+[parser.ts:174](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/parser-combinator/src/parser.ts#L174)
 
 ___
 
@@ -230,7 +230,7 @@ ___
 
 #### Defined in
 
-[parser.ts:120](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/parser-combinator/src/parser.ts#L120)
+[parser.ts:120](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/parser-combinator/src/parser.ts#L120)
 
 ___
 
@@ -256,7 +256,7 @@ ___
 
 #### Defined in
 
-[parser.ts:134](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/parser-combinator/src/parser.ts#L134)
+[parser.ts:134](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/parser-combinator/src/parser.ts#L134)
 
 ___
 
@@ -282,7 +282,7 @@ ___
 
 #### Defined in
 
-[parser.ts:247](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/parser-combinator/src/parser.ts#L247)
+[parser.ts:247](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/parser-combinator/src/parser.ts#L247)
 
 ___
 
@@ -308,7 +308,7 @@ ___
 
 #### Defined in
 
-[parser.ts:213](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/parser-combinator/src/parser.ts#L213)
+[parser.ts:213](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/parser-combinator/src/parser.ts#L213)
 
 ___
 
@@ -328,7 +328,7 @@ ___
 
 #### Defined in
 
-[parser.ts:97](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/parser-combinator/src/parser.ts#L97)
+[parser.ts:97](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/parser-combinator/src/parser.ts#L97)
 
 ___
 
@@ -356,4 +356,4 @@ ___
 
 #### Defined in
 
-[parser.ts:256](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/parser-combinator/src/parser.ts#L256)
+[parser.ts:256](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/parser-combinator/src/parser.ts#L256)

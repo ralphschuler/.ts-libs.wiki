@@ -64,7 +64,7 @@ Constructs an AIFunctionCaller instance.
 
 #### Defined in
 
-[index.ts:40](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/ai-function-caller/src/index.ts#L40)
+[index.ts:40](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/ai-function-caller/src/index.ts#L40)
 
 ## Properties
 
@@ -74,7 +74,7 @@ Constructs an AIFunctionCaller instance.
 
 #### Defined in
 
-[index.ts:32](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/ai-function-caller/src/index.ts#L32)
+[index.ts:32](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/ai-function-caller/src/index.ts#L32)
 
 ___
 
@@ -84,7 +84,7 @@ ___
 
 #### Defined in
 
-[index.ts:31](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/ai-function-caller/src/index.ts#L31)
+[index.ts:31](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/ai-function-caller/src/index.ts#L31)
 
 ___
 
@@ -94,7 +94,7 @@ ___
 
 #### Defined in
 
-[index.ts:33](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/ai-function-caller/src/index.ts#L33)
+[index.ts:33](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/ai-function-caller/src/index.ts#L33)
 
 ## Methods
 
@@ -112,7 +112,7 @@ A Promise resolving to MessageContent or AIFunctionCall.
 
 #### Defined in
 
-[index.ts:59](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/ai-function-caller/src/index.ts#L59)
+[index.ts:59](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/ai-function-caller/src/index.ts#L59)
 
 ___
 
@@ -140,7 +140,7 @@ Logs a message to the message array.
 
 #### Defined in
 
-[index.ts:51](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/ai-function-caller/src/index.ts#L51)
+[index.ts:51](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/ai-function-caller/src/index.ts#L51)
 
 ___
 
@@ -164,7 +164,7 @@ A Promise resolving to MessageContent or AIFunctionCall.
 
 #### Defined in
 
-[index.ts:74](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/ai-function-caller/src/index.ts#L74)
+[index.ts:74](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/ai-function-caller/src/index.ts#L74)
 
 ___
 
@@ -190,7 +190,7 @@ A Promise resolving to MessageContent or AIFunctionCall.
 
 #### Defined in
 
-[index.ts:96](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/ai-function-caller/src/index.ts#L96)
+[index.ts:96](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/ai-function-caller/src/index.ts#L96)
 
 ___
 
@@ -221,4 +221,4 @@ console.log(response); // 4
 
 #### Defined in
 
-[index.ts:121](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/ai-function-caller/src/index.ts#L121)
+[index.ts:121](https://github.com/ralphschuler/ts-libs/blob/78ac88b/packages/ai-function-caller/src/index.ts#L121)
