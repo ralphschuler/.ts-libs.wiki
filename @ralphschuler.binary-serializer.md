@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[index.ts:4](https://github.com/ralphschuler/ts-libs/blob/abff168/packages/binary-serializer/src/index.ts#L4)
+[index.ts:4](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/binary-serializer/src/index.ts#L4)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[index.ts:5](https://github.com/ralphschuler/ts-libs/blob/abff168/packages/binary-serializer/src/index.ts#L5)
+[index.ts:5](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/binary-serializer/src/index.ts#L5)
 
 ## Functions
 
@@ -72,7 +72,7 @@ ___
 
 #### Defined in
 
-[index.ts:56](https://github.com/ralphschuler/ts-libs/blob/abff168/packages/binary-serializer/src/index.ts#L56)
+[index.ts:56](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/binary-serializer/src/index.ts#L56)
 
 ___
 
@@ -93,7 +93,7 @@ ___
 
 #### Defined in
 
-[index.ts:46](https://github.com/ralphschuler/ts-libs/blob/abff168/packages/binary-serializer/src/index.ts#L46)
+[index.ts:46](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/binary-serializer/src/index.ts#L46)
 
 ___
 
@@ -114,7 +114,7 @@ ___
 
 #### Defined in
 
-[index.ts:42](https://github.com/ralphschuler/ts-libs/blob/abff168/packages/binary-serializer/src/index.ts#L42)
+[index.ts:42](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/binary-serializer/src/index.ts#L42)
 
 ___
 
@@ -147,7 +147,7 @@ ___
 
 #### Defined in
 
-[index.ts:50](https://github.com/ralphschuler/ts-libs/blob/abff168/packages/binary-serializer/src/index.ts#L50)
+[index.ts:50](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/binary-serializer/src/index.ts#L50)
 
 ___
 
@@ -167,7 +167,7 @@ ___
 
 #### Defined in
 
-[index.ts:17](https://github.com/ralphschuler/ts-libs/blob/abff168/packages/binary-serializer/src/index.ts#L17)
+[index.ts:17](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/binary-serializer/src/index.ts#L17)
 
 ___
 
@@ -188,4 +188,4 @@ ___
 
 #### Defined in
 
-[index.ts:35](https://github.com/ralphschuler/ts-libs/blob/abff168/packages/binary-serializer/src/index.ts#L35)
+[index.ts:35](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/binary-serializer/src/index.ts#L35)

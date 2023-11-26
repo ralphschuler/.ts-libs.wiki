@@ -26,7 +26,7 @@
 
 #### Defined in
 
-[index.ts:33](https://github.com/ralphschuler/ts-libs/blob/abff168/packages/prom-metrics-decorator/src/index.ts#L33)
+[index.ts:33](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/prom-metrics-decorator/src/index.ts#L33)
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-[index.ts:30](https://github.com/ralphschuler/ts-libs/blob/abff168/packages/prom-metrics-decorator/src/index.ts#L30)
+[index.ts:30](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/prom-metrics-decorator/src/index.ts#L30)
 
 ___
 
@@ -46,7 +46,7 @@ ___
 
 #### Defined in
 
-[index.ts:31](https://github.com/ralphschuler/ts-libs/blob/abff168/packages/prom-metrics-decorator/src/index.ts#L31)
+[index.ts:31](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/prom-metrics-decorator/src/index.ts#L31)
 
 ___
 
@@ -56,7 +56,7 @@ ___
 
 #### Defined in
 
-[index.ts:29](https://github.com/ralphschuler/ts-libs/blob/abff168/packages/prom-metrics-decorator/src/index.ts#L29)
+[index.ts:29](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/prom-metrics-decorator/src/index.ts#L29)
 
 ___
 
@@ -66,4 +66,4 @@ ___
 
 #### Defined in
 
-[index.ts:32](https://github.com/ralphschuler/ts-libs/blob/abff168/packages/prom-metrics-decorator/src/index.ts#L32)
+[index.ts:32](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/prom-metrics-decorator/src/index.ts#L32)

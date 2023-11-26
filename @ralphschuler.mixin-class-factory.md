@@ -40,7 +40,7 @@
 
 #### Defined in
 
-[index.ts:6](https://github.com/ralphschuler/ts-libs/blob/abff168/packages/mixin-class-factory/src/index.ts#L6)
+[index.ts:6](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/mixin-class-factory/src/index.ts#L6)
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[index.ts:16](https://github.com/ralphschuler/ts-libs/blob/abff168/packages/mixin-class-factory/src/index.ts#L16)
+[index.ts:16](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/mixin-class-factory/src/index.ts#L16)
 
 ___
 
@@ -93,4 +93,4 @@ ___
 
 #### Defined in
 
-[index.ts:57](https://github.com/ralphschuler/ts-libs/blob/abff168/packages/mixin-class-factory/src/index.ts#L57)
+[index.ts:57](https://github.com/ralphschuler/ts-libs/blob/19a1b60/packages/mixin-class-factory/src/index.ts#L57)
