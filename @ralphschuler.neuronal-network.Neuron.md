@@ -51,7 +51,7 @@
 
 #### Defined in
 
-[index.ts:11](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/neuronal-network/src/index.ts#L11)
+[index.ts:11](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/neuronal-network/src/index.ts#L11)
 
 ## Properties
 
@@ -61,7 +61,7 @@
 
 #### Defined in
 
-[index.ts:9](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/neuronal-network/src/index.ts#L9)
+[index.ts:9](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/neuronal-network/src/index.ts#L9)
 
 ___
 
@@ -71,7 +71,7 @@ ___
 
 #### Defined in
 
-[index.ts:7](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/neuronal-network/src/index.ts#L7)
+[index.ts:7](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/neuronal-network/src/index.ts#L7)
 
 ___
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-[index.ts:8](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/neuronal-network/src/index.ts#L8)
+[index.ts:8](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/neuronal-network/src/index.ts#L8)
 
 ## Methods
 
@@ -101,7 +101,7 @@ ___
 
 #### Defined in
 
-[index.ts:20](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/neuronal-network/src/index.ts#L20)
+[index.ts:20](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/neuronal-network/src/index.ts#L20)
 
 ___
 
@@ -122,7 +122,7 @@ ___
 
 #### Defined in
 
-[index.ts:15](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/neuronal-network/src/index.ts#L15)
+[index.ts:15](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/neuronal-network/src/index.ts#L15)
 
 ___
 
@@ -142,7 +142,7 @@ ___
 
 #### Defined in
 
-[index.ts:28](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/neuronal-network/src/index.ts#L28)
+[index.ts:28](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/neuronal-network/src/index.ts#L28)
 
 ___
 
@@ -156,4 +156,4 @@ ___
 
 #### Defined in
 
-[index.ts:34](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/neuronal-network/src/index.ts#L34)
+[index.ts:34](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/neuronal-network/src/index.ts#L34)

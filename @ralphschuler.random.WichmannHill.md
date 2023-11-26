@@ -49,7 +49,7 @@
 
 #### Defined in
 
-[strategies/WichmannHill.strategy.ts:10](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/random/src/strategies/WichmannHill.strategy.ts#L10)
+[strategies/WichmannHill.strategy.ts:10](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/random/src/strategies/WichmannHill.strategy.ts#L10)
 
 ## Properties
 
@@ -59,7 +59,7 @@
 
 #### Defined in
 
-[strategies/WichmannHill.strategy.ts:6](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/random/src/strategies/WichmannHill.strategy.ts#L6)
+[strategies/WichmannHill.strategy.ts:6](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/random/src/strategies/WichmannHill.strategy.ts#L6)
 
 ___
 
@@ -69,7 +69,7 @@ ___
 
 #### Defined in
 
-[strategies/WichmannHill.strategy.ts:7](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/random/src/strategies/WichmannHill.strategy.ts#L7)
+[strategies/WichmannHill.strategy.ts:7](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/random/src/strategies/WichmannHill.strategy.ts#L7)
 
 ___
 
@@ -79,7 +79,7 @@ ___
 
 #### Defined in
 
-[strategies/WichmannHill.strategy.ts:8](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/random/src/strategies/WichmannHill.strategy.ts#L8)
+[strategies/WichmannHill.strategy.ts:8](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/random/src/strategies/WichmannHill.strategy.ts#L8)
 
 ___
 
@@ -93,7 +93,7 @@ ___
 
 #### Defined in
 
-[PseudoRandomNumberGenerator.ts:4](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/random/src/PseudoRandomNumberGenerator.ts#L4)
+[PseudoRandomNumberGenerator.ts:4](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/random/src/PseudoRandomNumberGenerator.ts#L4)
 
 ## Methods
 
@@ -111,7 +111,7 @@ ___
 
 #### Defined in
 
-[strategies/WichmannHill.strategy.ts:22](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/random/src/strategies/WichmannHill.strategy.ts#L22)
+[strategies/WichmannHill.strategy.ts:22](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/random/src/strategies/WichmannHill.strategy.ts#L22)
 
 ___
 
@@ -136,7 +136,7 @@ ___
 
 #### Defined in
 
-[strategies/WichmannHill.strategy.ts:61](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/random/src/strategies/WichmannHill.strategy.ts#L61)
+[strategies/WichmannHill.strategy.ts:61](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/random/src/strategies/WichmannHill.strategy.ts#L61)
 
 ___
 
@@ -150,4 +150,4 @@ ___
 
 #### Defined in
 
-[strategies/WichmannHill.strategy.ts:45](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/random/src/strategies/WichmannHill.strategy.ts#L45)
+[strategies/WichmannHill.strategy.ts:45](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/random/src/strategies/WichmannHill.strategy.ts#L45)

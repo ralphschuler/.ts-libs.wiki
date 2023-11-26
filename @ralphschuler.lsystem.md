@@ -30,4 +30,4 @@
 
 #### Defined in
 
-[index.ts:1](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/lsystem/src/index.ts#L1)
+[index.ts:1](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/lsystem/src/index.ts#L1)

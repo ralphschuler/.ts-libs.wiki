@@ -51,7 +51,7 @@
 
 #### Defined in
 
-[PseudoRandomNumberGenerator.ts:6](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/random/src/PseudoRandomNumberGenerator.ts#L6)
+[PseudoRandomNumberGenerator.ts:6](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/random/src/PseudoRandomNumberGenerator.ts#L6)
 
 ## Properties
 
@@ -61,7 +61,7 @@
 
 #### Defined in
 
-[PseudoRandomNumberGenerator.ts:4](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/random/src/PseudoRandomNumberGenerator.ts#L4)
+[PseudoRandomNumberGenerator.ts:4](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/random/src/PseudoRandomNumberGenerator.ts#L4)
 
 ## Methods
 
@@ -75,7 +75,7 @@
 
 #### Defined in
 
-[PseudoRandomNumberGenerator.ts:10](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/random/src/PseudoRandomNumberGenerator.ts#L10)
+[PseudoRandomNumberGenerator.ts:10](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/random/src/PseudoRandomNumberGenerator.ts#L10)
 
 ___
 
@@ -96,4 +96,4 @@ ___
 
 #### Defined in
 
-[PseudoRandomNumberGenerator.ts:24](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/random/src/PseudoRandomNumberGenerator.ts#L24)
+[PseudoRandomNumberGenerator.ts:24](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/random/src/PseudoRandomNumberGenerator.ts#L24)

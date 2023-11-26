@@ -139,4 +139,4 @@ Renames and re-exports [__type](../wiki/@ralphschuler.assert#__type)
 
 #### Defined in
 
-[packages/assert/src/index.ts:35](https://github.com/ralphschuler/ts-libs/blob/71540d5/packages/assert/src/index.ts#L35)
+[packages/assert/src/index.ts:35](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/assert/src/index.ts#L35)
