@@ -1,1 +1,0 @@
-# Module: @ralphschuler/state-store
