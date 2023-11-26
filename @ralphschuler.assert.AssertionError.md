@@ -49,7 +49,7 @@ Error.constructor
 
 #### Defined in
 
-[packages/assert/src/errors/AssertionError.error.ts:2](https://github.com/ralphschuler/ts-libs/blob/029ba0e/packages/assert/src/errors/AssertionError.error.ts#L2)
+[packages/assert/src/errors/AssertionError.error.ts:2](https://github.com/ralphschuler/ts-libs/blob/2bcc527/packages/assert/src/errors/AssertionError.error.ts#L2)
 
 ## Properties
 
