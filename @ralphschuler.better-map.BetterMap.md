@@ -251,7 +251,7 @@ A new map with the filtered values.
 
 #### Defined in
 
-[packages/better-map/src/index.ts:26](https://github.com/ralphschuler/ts-libs/blob/aaca676/packages/better-map/src/index.ts#L26)
+[packages/better-map/src/index.ts:26](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/better-map/src/index.ts#L26)
 
 ___
 
@@ -377,7 +377,7 @@ A new map with the mapped values.
 
 #### Defined in
 
-[packages/better-map/src/index.ts:40](https://github.com/ralphschuler/ts-libs/blob/aaca676/packages/better-map/src/index.ts#L40)
+[packages/better-map/src/index.ts:40](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/better-map/src/index.ts#L40)
 
 ___
 
@@ -428,7 +428,7 @@ Updates a value in the map if it exists, otherwise sets it to the default value.
 
 #### Defined in
 
-[packages/better-map/src/index.ts:16](https://github.com/ralphschuler/ts-libs/blob/aaca676/packages/better-map/src/index.ts#L16)
+[packages/better-map/src/index.ts:16](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/better-map/src/index.ts#L16)
 
 ___
 

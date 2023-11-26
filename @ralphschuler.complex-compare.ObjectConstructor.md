@@ -33,4 +33,4 @@
 
 #### Defined in
 
-[index.ts:9](https://github.com/ralphschuler/ts-libs/blob/aaca676/packages/complex-compare/src/index.ts#L9)
+[index.ts:9](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/complex-compare/src/index.ts#L9)

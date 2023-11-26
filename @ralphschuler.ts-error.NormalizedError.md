@@ -53,7 +53,7 @@ Error.constructor
 
 #### Defined in
 
-[packages/ts-error/src/errors/NormalizedError.error.ts:6](https://github.com/ralphschuler/ts-libs/blob/aaca676/packages/ts-error/src/errors/NormalizedError.error.ts#L6)
+[packages/ts-error/src/errors/NormalizedError.error.ts:6](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/ts-error/src/errors/NormalizedError.error.ts#L6)
 
 ## Properties
 
@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-[packages/ts-error/src/errors/NormalizedError.error.ts:4](https://github.com/ralphschuler/ts-libs/blob/aaca676/packages/ts-error/src/errors/NormalizedError.error.ts#L4)
+[packages/ts-error/src/errors/NormalizedError.error.ts:4](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/ts-error/src/errors/NormalizedError.error.ts#L4)
 
 ___
 
@@ -115,7 +115,7 @@ ___
 
 #### Defined in
 
-[packages/ts-error/src/errors/NormalizedError.error.ts:2](https://github.com/ralphschuler/ts-libs/blob/aaca676/packages/ts-error/src/errors/NormalizedError.error.ts#L2)
+[packages/ts-error/src/errors/NormalizedError.error.ts:2](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/ts-error/src/errors/NormalizedError.error.ts#L2)
 
 ___
 
@@ -139,7 +139,7 @@ ___
 
 #### Defined in
 
-[packages/ts-error/src/errors/NormalizedError.error.ts:3](https://github.com/ralphschuler/ts-libs/blob/aaca676/packages/ts-error/src/errors/NormalizedError.error.ts#L3)
+[packages/ts-error/src/errors/NormalizedError.error.ts:3](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/ts-error/src/errors/NormalizedError.error.ts#L3)
 
 ___
 

@@ -53,7 +53,7 @@ Error.constructor
 
 #### Defined in
 
-[packages/assert/src/errors/AssertionError.error.ts:10](https://github.com/ralphschuler/ts-libs/blob/aaca676/packages/assert/src/errors/AssertionError.error.ts#L10)
+[packages/assert/src/errors/AssertionError.error.ts:10](https://github.com/ralphschuler/ts-libs/blob/b5c6291/packages/assert/src/errors/AssertionError.error.ts#L10)
 
 ## Properties
 
