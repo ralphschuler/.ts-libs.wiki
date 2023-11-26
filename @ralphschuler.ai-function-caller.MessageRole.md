@@ -23,7 +23,7 @@ Represents an assistant's message.
 
 #### Defined in
 
-[types/Message.ts:33](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/ai-function-caller/src/types/Message.ts#L33)
+[types/Message.ts:33](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/ai-function-caller/src/types/Message.ts#L33)
 
 ___
 
@@ -35,7 +35,7 @@ Represents a function's message.
 
 #### Defined in
 
-[types/Message.ts:27](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/ai-function-caller/src/types/Message.ts#L27)
+[types/Message.ts:27](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/ai-function-caller/src/types/Message.ts#L27)
 
 ___
 
@@ -47,7 +47,7 @@ Represents a system's message.
 
 #### Defined in
 
-[types/Message.ts:29](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/ai-function-caller/src/types/Message.ts#L29)
+[types/Message.ts:29](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/ai-function-caller/src/types/Message.ts#L29)
 
 ___
 
@@ -59,4 +59,4 @@ Represents a user's message.
 
 #### Defined in
 
-[types/Message.ts:31](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/ai-function-caller/src/types/Message.ts#L31)
+[types/Message.ts:31](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/ai-function-caller/src/types/Message.ts#L31)

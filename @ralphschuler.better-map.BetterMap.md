@@ -2,12 +2,14 @@
 
 [@ralphschuler/better-map](../wiki/@ralphschuler.better-map).BetterMap
 
+A better Map class that has some more useful methods.
+
 ## Type parameters
 
-| Name |
-| :------ |
-| `k` |
-| `v` |
+| Name | Description |
+| :------ | :------ |
+| `k` | The type of the keys. |
+| `v` | The type of the values. |
 
 ## Hierarchy
 
@@ -233,19 +235,23 @@ ___
 
 ▸ **filter**(`predicate`): [`BetterMap`](../wiki/@ralphschuler.better-map.BetterMap)\<`k`, `v`\>
 
+Filters the map by a predicate.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `predicate` | (`v`: `v`, `k`: `k`) => `boolean` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `predicate` | (`v`: `v`, `k`: `k`) => `boolean` | The predicate to filter by. |
 
 #### Returns
 
 [`BetterMap`](../wiki/@ralphschuler.better-map.BetterMap)\<`k`, `v`\>
 
+A new map with the filtered values.
+
 #### Defined in
 
-[packages/better-map/src/index.ts:7](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/better-map/src/index.ts#L7)
+[packages/better-map/src/index.ts:26](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/better-map/src/index.ts#L26)
 
 ___
 
@@ -354,6 +360,8 @@ ___
 
 ▸ **merge**(`map`, `resolve?`): `void`
 
+Maps the map by a predicate.
+
 #### Parameters
 
 | Name | Type |
@@ -365,9 +373,11 @@ ___
 
 `void`
 
+A new map with the mapped values.
+
 #### Defined in
 
-[packages/better-map/src/index.ts:16](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/better-map/src/index.ts#L16)
+[packages/better-map/src/index.ts:40](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/better-map/src/index.ts#L40)
 
 ___
 
@@ -402,13 +412,15 @@ ___
 
 ▸ **update**(`key`, `updater`, `notset?`): `void`
 
+Updates a value in the map if it exists, otherwise sets it to the default value.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `key` | `k` |
-| `updater` | (`v`: `v`, `k`: `k`) => `v` |
-| `notset?` | `v` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `key` | `k` | The key of the value to update. |
+| `updater` | (`v`: `v`, `k`: `k`) => `v` | The function to update the value with. |
+| `notset?` | `v` | The default value to set if the key does not exist. |
 
 #### Returns
 
@@ -416,7 +428,7 @@ ___
 
 #### Defined in
 
-[packages/better-map/src/index.ts:2](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/better-map/src/index.ts#L2)
+[packages/better-map/src/index.ts:16](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/better-map/src/index.ts#L16)
 
 ___
 

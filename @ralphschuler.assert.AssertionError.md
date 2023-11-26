@@ -2,6 +2,10 @@
 
 [@ralphschuler/assert](../wiki/@ralphschuler.assert).AssertionError
 
+AssertionError
+
+**`Param`**
+
 ## Hierarchy
 
 - `Error`
@@ -49,7 +53,7 @@ Error.constructor
 
 #### Defined in
 
-[packages/assert/src/errors/AssertionError.error.ts:2](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/assert/src/errors/AssertionError.error.ts#L2)
+[packages/assert/src/errors/AssertionError.error.ts:10](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/assert/src/errors/AssertionError.error.ts#L10)
 
 ## Properties
 

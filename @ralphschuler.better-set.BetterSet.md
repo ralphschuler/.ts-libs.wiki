@@ -2,11 +2,13 @@
 
 [@ralphschuler/better-set](../wiki/@ralphschuler.better-set).BetterSet
 
+A better Set class with more methods.
+
 ## Type parameters
 
-| Name |
-| :------ |
-| `v` |
+| Name | Description |
+| :------ | :------ |
+| `v` | The type of the values. |
 
 ## Hierarchy
 
@@ -192,6 +194,8 @@ ___
 
 ▸ **both**(`set`): `Set`\<`v`\>
 
+Maps the set by a predicate.
+
 #### Parameters
 
 | Name | Type |
@@ -202,9 +206,11 @@ ___
 
 `Set`\<`v`\>
 
+A new set with the mapped values.
+
 #### Defined in
 
-[packages/better-set/src/index.ts:27](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/better-set/src/index.ts#L27)
+[packages/better-set/src/index.ts:56](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/better-set/src/index.ts#L56)
 
 ___
 
@@ -278,6 +284,8 @@ ___
 
 ▸ **except**(`set`): `Set`\<`v`\>
 
+Maps the set by a predicate.
+
 #### Parameters
 
 | Name | Type |
@@ -288,9 +296,11 @@ ___
 
 `Set`\<`v`\>
 
+A new set with the mapped values.
+
 #### Defined in
 
-[packages/better-set/src/index.ts:18](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/better-set/src/index.ts#L18)
+[packages/better-set/src/index.ts:41](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/better-set/src/index.ts#L41)
 
 ___
 
@@ -298,19 +308,23 @@ ___
 
 ▸ **filter**(`predicate`): [`BetterSet`](../wiki/@ralphschuler.better-set.BetterSet)\<`v`\>
 
+Filters the set by a predicate.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `predicate` | (`v`: `v`) => `boolean` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `predicate` | (`v`: `v`) => `boolean` | The predicate to filter by. |
 
 #### Returns
 
 [`BetterSet`](../wiki/@ralphschuler.better-set.BetterSet)\<`v`\>
 
+A new set with the filtered values.
+
 #### Defined in
 
-[packages/better-set/src/index.ts:2](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/better-set/src/index.ts#L2)
+[packages/better-set/src/index.ts:13](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/better-set/src/index.ts#L13)
 
 ___
 
@@ -391,6 +405,8 @@ ___
 
 ▸ **merge**(`set`): `void`
 
+Maps the set by a predicate.
+
 #### Parameters
 
 | Name | Type |
@@ -401,9 +417,11 @@ ___
 
 `void`
 
+A new set with the mapped values.
+
 #### Defined in
 
-[packages/better-set/src/index.ts:11](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/better-set/src/index.ts#L11)
+[packages/better-set/src/index.ts:28](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/better-set/src/index.ts#L28)
 
 ___
 

@@ -44,7 +44,7 @@ Represents an AI function, including its name, description, parameters, and the 
 
 #### Defined in
 
-[types/AIFunction.ts:84](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/ai-function-caller/src/types/AIFunction.ts#L84)
+[types/AIFunction.ts:84](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/ai-function-caller/src/types/AIFunction.ts#L84)
 
 ___
 
@@ -63,7 +63,7 @@ Represents a call to an AI function, including the function name and arguments.
 
 #### Defined in
 
-[types/AIFunction.ts:63](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/ai-function-caller/src/types/AIFunction.ts#L63)
+[types/AIFunction.ts:63](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/ai-function-caller/src/types/AIFunction.ts#L63)
 
 ___
 
@@ -84,7 +84,7 @@ Represents a message in the system.
 
 #### Defined in
 
-[types/Message.ts:6](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/ai-function-caller/src/types/Message.ts#L6)
+[types/Message.ts:6](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/ai-function-caller/src/types/Message.ts#L6)
 
 ___
 
@@ -96,7 +96,7 @@ Defines the content of a message, represented as a string.
 
 #### Defined in
 
-[types/Message.ts:20](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/ai-function-caller/src/types/Message.ts#L20)
+[types/Message.ts:20](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/ai-function-caller/src/types/Message.ts#L20)
 
 ___
 
@@ -108,4 +108,4 @@ Represents the sender of a message, identified by a string.
 
 #### Defined in
 
-[types/Message.ts:39](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/ai-function-caller/src/types/Message.ts#L39)
+[types/Message.ts:39](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/ai-function-caller/src/types/Message.ts#L39)

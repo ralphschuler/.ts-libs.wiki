@@ -46,7 +46,7 @@
 
 #### Defined in
 
-[Seed.ts:6](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/Seed.ts#L6)
+[Seed.ts:6](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/random/src/Seed.ts#L6)
 
 ## Properties
 
@@ -56,7 +56,7 @@
 
 #### Defined in
 
-[Seed.ts:4](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/Seed.ts#L4)
+[Seed.ts:4](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/random/src/Seed.ts#L4)
 
 ## Accessors
 
@@ -70,7 +70,7 @@
 
 #### Defined in
 
-[Seed.ts:20](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/Seed.ts#L20)
+[Seed.ts:20](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/random/src/Seed.ts#L20)
 
 ___
 
@@ -84,7 +84,7 @@ ___
 
 #### Defined in
 
-[Seed.ts:24](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/Seed.ts#L24)
+[Seed.ts:24](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/random/src/Seed.ts#L24)
 
 ## Methods
 
@@ -104,7 +104,7 @@ ___
 
 #### Defined in
 
-[Seed.ts:38](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/Seed.ts#L38)
+[Seed.ts:38](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/random/src/Seed.ts#L38)
 
 ___
 
@@ -125,7 +125,7 @@ ___
 
 #### Defined in
 
-[Seed.ts:42](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/Seed.ts#L42)
+[Seed.ts:42](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/random/src/Seed.ts#L42)
 
 ___
 
@@ -145,7 +145,7 @@ ___
 
 #### Defined in
 
-[Seed.ts:32](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/Seed.ts#L32)
+[Seed.ts:32](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/random/src/Seed.ts#L32)
 
 ___
 
@@ -165,4 +165,4 @@ ___
 
 #### Defined in
 
-[Seed.ts:28](https://github.com/ralphschuler/ts-libs/blob/62a394d/packages/random/src/Seed.ts#L28)
+[Seed.ts:28](https://github.com/ralphschuler/ts-libs/blob/8e065a0/packages/random/src/Seed.ts#L28)
